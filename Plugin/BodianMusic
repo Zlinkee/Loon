@@ -1,6 +1,7 @@
 #!name = 波点音乐VIP
 #!desc = 会员调试最高可收听无损音源移除部分UI杂项屏蔽贴片广告弹窗广告
 #!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/90/9c/52909cfd-0898-ac22-8907-052708a05375/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.png
+#!loon_version = 3.5.1
 
 [Rewrite]
 request if ${url} ~= /^http:\/\/log\.kuwo\.cn\/music\.yl\?encv=1/i then reject_dict(200)
