@@ -1,6 +1,7 @@
 #!name = YouTube
 #!desc = 屏蔽视频播放广告屏蔽浏览推荐广告 自定义关闭上传和短视频
 #!icon = https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwQesfH0QRKCYsH1fcKEJTc0Y4t60QL8dq7TGP2-G-ViQIjn4fjGMueW0&s=10
+#!loon_version = 3.5.1
 
 [Argument]
 Upload = switch,false,tag=屏蔽上传
